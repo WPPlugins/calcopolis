@@ -1,0 +1,18 @@
+.calcopolis-embed-placeholder {
+	border: 1px dashed #8c8f94;
+	padding: 1.25rem;
+	background: #f6f7f7;
+}
+
+.calcopolis-embed-card strong {
+	display: block;
+	font-size: 1.1rem;
+	margin-bottom: 0.35rem;
+	color: #1d2327;
+}
+
+.calcopolis-embed-card code {
+	display: inline-block;
+	margin-top: 0.35rem;
+	font-size: 0.85rem;
+}

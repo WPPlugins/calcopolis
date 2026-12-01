@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "calcopolis/embed",
+  "title": "Calcopolis Form",
+  "category": "embed",
+  "icon": "calculator",
+  "description": "Embed a Calcopolis calculator or form.",
+  "keywords": ["calcopolis", "calculator", "form", "embed"],
+  "textdomain": "calcopolis",
+  "attributes": {
+    "id": {
+      "type": "string",
+      "default": ""
+    },
+    "formName": {
+      "type": "string",
+      "default": ""
+    },
+    "anchor": {
+      "type": "string",
+      "default": ""
+    },
+    "position": {
+      "type": "string",
+      "default": ""
+    },
+    "animation": {
+      "type": "boolean",
+      "default": true
+    },
+    "lazy": {
+      "type": "boolean",
+      "default": false
+    },
+    "defaults": {
+      "type": "object",
+      "default": {}
+    },
+    "advancedJson": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": false
+  },
+  "editorScript": "file:./editor.js",
+  "editorStyle": "file:./editor.css"
+}
